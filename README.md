@@ -1,4 +1,4 @@
-# MailMind – AI Gmail Summarizer 📧🤖
+# Cognify – AI-Powered Video Knowledge & Retrieval Engine 📧🤖
 
 A beautiful web dashboard that connects to your Gmail, reads new emails (including attachments), and generates intelligent summaries using **Google Gemini AI**.
 
