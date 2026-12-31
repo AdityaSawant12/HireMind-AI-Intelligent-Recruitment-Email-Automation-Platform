@@ -1,4 +1,4 @@
-# Cognify – AI-Powered Video Knowledge & Retrieval Engine 📧🤖
+# HireMind AI – Intelligent Recruitment & Email Automation Platform 📧🤖
 
 A beautiful web dashboard that connects to your Gmail, reads new emails (including attachments), and generates intelligent summaries using **Google Gemini AI**.
 
